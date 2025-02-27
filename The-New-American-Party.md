@@ -1,4 +1,4 @@
-# The New American Party
+
 
 ## A Common-Sense Future for America
 We are The New American Party.
@@ -8,7 +8,7 @@ We are centrists – former Republicans, Democrats, Independents that no longer 
 ## We are Constitutionalists
 The US Constitution is the fundamental framework of our society. It is the bedrock of our democracy, ensuring the rights and freedoms of every American while providing a system of governance that balances power, protects individual liberties, and fosters social harmony. The New American Party is deeply committed to upholding and defending the Constitution as the guiding document of our nation.
 
-## We are pragmatists
+## We are Pragmatists
 We are a party of common sense, focused on addressing the most important issues that affect Americans’ lives – kitchen table issues, not culture wars.
 
 
@@ -20,33 +20,33 @@ We are a party of common sense, focused on addressing the most important issues 
 * Retirement savings and Social Security
 * Small business support and entrepreneurship opportunities
 * Debt (student loans, medical debt, credit cards)
-* Healthcare
+### Healthcare
 * Access to affordable healthcare
 * Cost of prescription drugs
 * Health insurance coverage and premiums
 * Mental health care availability
 * Elderly care and long-term care services
 * Reproductive healthcare access
-* Education
+### Education
 * Cost of college and student loan debt
 * Quality of public schools
 * School choice and charter schools
 * Vocational training and apprenticeships
 * Teacher pay and retention
 * Early childhood education and childcare affordability
-* Family and Social Issues
+### Family and Social Issues
 * Paid family leave and parental support
 * Affordable childcare options
 * Work-life balance and flexible work arrangements
 * Criminal justice and public safety
 * Gun safety and community violence prevention
-* Housing and Infrastructure
+### Housing and Infrastructure
 * Affordable housing and homeownership
 * Rent control and eviction protections
 * Public transportation access
 * Broadband internet access in rural and underserved areas
 * Road and bridge conditions
-* Energy and Environment
+### Energy and Environment
 * Gas and energy prices
 * Utility costs (electricity, heating, water)
 * Clean energy and sustainability efforts
@@ -55,7 +55,7 @@ We are a party of common sense, focused on addressing the most important issues 
 * Crime rates and police-community relations
 * Immigration policy and border security
 * Disaster response and emergency preparedness
-* Technology and Workforce Development
+### Technology and Workforce Development
 * Job automation and AI’s impact on employment
 * Access to high-speed internet for remote work and education
 * Digital privacy and cybersecurity protections
