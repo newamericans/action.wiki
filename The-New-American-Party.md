@@ -11,6 +11,7 @@ The US Constitution is the fundamental framework of our society. It is the bedro
 ## We are Pragmatists
 We are a party of common sense, focused on addressing the most important issues that affect Americans’ lives – kitchen table issues, not culture wars.
 
+### Economy
 
 * Cost of living (housing, food, utilities)
 * Inflation and rising prices
