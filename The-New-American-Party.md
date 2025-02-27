@@ -61,7 +61,7 @@ We are a party of common sense, focused on addressing the most important issues 
 * Access to high-speed internet for remote work and education
 * Digital privacy and cybersecurity protections
 
-These are the issues that the overwhelming majority of Americans care about, and they should be the priority!
+**These are the issues** that the overwhelming majority of Americans care about, and **they should be the priority**!
 
 ## We Are Globalists and Nationalists
 We believe America’s strength comes from both its ability to lead on the world stage and its commitment to protecting the well-being of its own citizens. We reject the false choice between globalism and nationalism—we embrace both.
@@ -91,7 +91,8 @@ For too long, America has been stuck in cycles of division, stagnation, and decl
 
 We reject the politics of fear and resentment. We believe in an America where freedom is balanced with responsibility, strength is wielded with wisdom, and opportunity is open to all. We are not here to relive the past—we are here to build the future.
 
-A United America is not just a dream; it’s a choice. We choose to govern with common sense, to innovate fearlessly, and to ensure that every American has a stake in our shared success. The status quo is broken—together, we will build something better.
+A United America is not just a dream; it’s a choice. We choose to govern with common sense, to innovate fearlessly, and to ensure that every American has a stake in our shared success. The status quo is broken -- together, we will build something better.
+
 Welcome to the New American Party.
 
 
