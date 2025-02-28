@@ -95,6 +95,8 @@ A United America is not just a dream; it’s a choice. We choose to govern with 
 
 Welcome to the New American Party.
 
+[Join our mailing list to get notified of virtual and in-person events.](https://forms.gle/YgjMfpCoUNXnnU5s7)
+
 
 
 
