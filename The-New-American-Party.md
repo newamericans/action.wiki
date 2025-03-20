@@ -5,7 +5,7 @@ We are The New American Party.
  
 We are centrists – former Republicans, Democrats, Independents that no longer feel at home in the parties of the past. We long for a strong, united America. We are the purple party.
 
-[Join our mailing list to get notified of virtual and in-person events.](https://forms.gle/YgjMfpCoUNXnnU5s7)
+[📥 Join our mailing list to get notified of virtual and in-person events.](https://forms.gle/YgjMfpCoUNXnnU5s7)
 
 ## We are Constitutionalists
 The US Constitution is the fundamental framework of our society. It is the bedrock of our democracy, ensuring the rights and freedoms of every American while providing a system of governance that balances power, protects individual liberties, and fosters social harmony. The New American Party is deeply committed to upholding and defending the Constitution as the guiding document of our nation.
