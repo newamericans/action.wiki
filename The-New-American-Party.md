@@ -1,4 +1,4 @@
-
+![The New American Party](https://i.imgur.com/EHMczQg.png)
 
 ## A Common-Sense Future for America
 We are The New American Party.
