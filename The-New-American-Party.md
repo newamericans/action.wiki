@@ -5,6 +5,8 @@ We are The New American Party.
  
 We are centrists – former Republicans, Democrats, Independents that no longer feel at home in the parties of the past. We long for a strong, united America. We are the purple party.
 
+🚀 [Join our Facebook Group](https://www.facebook.com/groups/962005519465406)
+
 📥 [Join our mailing list to get notified of virtual and in-person events.](https://forms.gle/YgjMfpCoUNXnnU5s7)
 
 ## We are Constitutionalists
